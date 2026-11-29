@@ -592,7 +592,7 @@
   setInterval(festiveApply, 3600000);
   var XMAS = [
     { name: "Christmas tree and Casino lights", where: "Place du Casino", ll: [43.7397, 7.4277], from: "2026-11-29", to: "2027-01-10", photo: "img/casino-christmas-2026.jpg", alt: "The Casino and its Christmas tree on the night the lights were switched on",
-      what: "The giant Christmas tree in front of the Casino is lit on Sunday 29 November at 18:00. Light shows play on the Casino front every 30 minutes from 18:00 to midnight on 4–6 and 11–13 December, then every evening from 18 December to 10 January. Christmas chalets line the Avenue de Monte-Carlo until 3 January.",
+      what: "The giant Christmas tree in front of the Casino is now lit: it was switched on on Sunday 29 November. Light shows play on the Casino front every 30 minutes from 18:00 to midnight on 4–6 and 11–13 December, then every evening from 18 December to 10 January. Christmas chalets line the Avenue de Monte-Carlo until 3 January.",
       tip: "From the Christmas village, the public lifts by the Auditorium take you straight up. No climb.", route: "port-casino" },
     { name: "Christmas Village", where: "Quai Albert 1er, Port Hercule", ll: PORT, from: "2026-12-04", to: "2027-01-03",
       what: "This year’s theme is “The Enchanted Forest”: wooden chalets with gifts and festive food, a big wheel over the harbour and rides for children. Open every day from 11:00, and from 16:00 on the opening day.",
