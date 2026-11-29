@@ -186,7 +186,7 @@
   }
   function areaCounts(items) { var c = {}; items.forEach(function (e) { c[e.a] = (c[e.a] || 0) + 1; }); return c; }
   function areaHead(a, n) { return '<li class="g-sec area-sec"><span>' + window.MMEUI.esc(t(a)) + "</span><small>" + n + "</small></li>"; }
-  function essTitle(e) { return e.n || t(CAT_ONE[e.k]); }
+  function essTitle(e) { return e.n ? t(e.n) : t(CAT_ONE[e.k]); }
   function essDetails(e) {
     var d = [];
     if (e.wc === "yes") d.push(t("Wheelchair accessible"));
@@ -194,7 +194,7 @@
     if (e.fee === "yes") d.push(t("Small charge"));
     if (e.baby) d.push(t("Baby changing"));
     if (e.h) d.push(e.h);
-    if (e.loc) d.push(e.loc);
+    if (e.loc) d.push(t(e.loc));
     return d.join(" · ");
   }
   function essIcon(e) {
