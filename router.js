@@ -9,6 +9,9 @@
   var lat = new Float64Array(N), lng = new Float64Array(N);
   for (var i = 0; i < N; i++) { lat[i] = G.n[2 * i] / 1e6; lng[i] = G.n[2 * i + 1] / 1e6; }
   var liftAt = G.lifts; // node index -> { name, level, ... }
+  // Public lifts reported out of service on site: node -> last day closed (routes avoid them until then).
+  var LIFTS_DOWN = { 3094: "2026-12-31" }; // La Poste, Rue Grimaldi: notice says back by 31 Dec 2026 (seen 29 Nov)
+  function liftDown(n) { var u = LIFTS_DOWN[n]; return !!u && new Date().toISOString().slice(0, 10) <= u; }
   // Underground walkways (1) and covered passages (2), by edge index.
   var under = {};
   (G.tun || []).forEach(function (k) { under[k] = 1; });
@@ -263,6 +266,7 @@
         if (closed && closed[fw0(k)]) continue;
         // Wheelchair or pushchair: no steps, no escalators, no lifts marked as not wheelchair-accessible.
         if (opts.wheelchair && (e[3] === 2 || e[3] === 3 || (liftAt[v] && liftAt[v].wheelchair === "no"))) continue;
+        if (liftDown(v)) continue;
         var c = legCost(e, fwd, avoid).cost + (liftAt[v] ? LIFT_WAIT : 0);
         // Climbing on foot (not by lift or escalator) costs about 10 seconds a metre for an easy walker.
         if (e[3] !== 3 && e[3] !== 4) {
@@ -442,6 +446,7 @@
         if (seen[v]) continue;
         if (activeClosed && activeClosed[fwd ? k : -k - 1]) continue;
         if (opts.wheelchair && (e[3] === 2 || e[3] === 3 || (liftAt[v] && liftAt[v].wheelchair === "no"))) continue;
+        if (liftDown(v)) continue;
         var lc = legCost(e, fwd, avoid), c = lc.cost + (liftAt[v] ? LIFT_WAIT : 0), sec = lc.secs + (liftAt[v] ? LIFT_WAIT : 0);
         if (e[3] !== 3 && e[3] !== 4) { var up = climb(u, v); if (up > 0) { c += up * (avoid ? 12 : 7); sec += up * 4; } }
         if (dist[u] + c < dist[v]) { dist[v] = dist[u] + c; secsA[v] = secsA[u] + sec; mA[v] = mA[u] + e[2]; push([dist[v], v]); }
