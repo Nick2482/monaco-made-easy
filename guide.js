@@ -126,9 +126,15 @@
   var VIRT = { find: "Search everything", saved: "My places" };
   function currentCat() { var c = (location.hash.split("/")[2] || "").split("?")[0]; return COLOR[c] || VIRT[c] ? c : "eat"; }
   function currentGrp(cat) { var g = (location.hash.split("/")[3] || "").split("?")[0]; return cat === "eat" && GRPS.some(function (x) { return x[0] === g; }) ? g : ""; }
+  // Some places are listed in two sections (a tabac that is also a souvenir shop). Show them once in Search and My places.
+  var dupOf = null;
+  function isDup(e) {
+    if (!dupOf) { dupOf = new Set(); var seen = {}; (window.MMEGuidePlaces || []).forEach(function (p) { var k = favKey(p); if (seen[k]) dupOf.add(p); else seen[k] = 1; }); }
+    return dupOf.has(e);
+  }
   function inCat(e, cat, grp) {
-    if (cat === "find") return true;
-    if (cat === "saved") return isFav(e);
+    if (cat === "find") return !isDup(e);
+    if (cat === "saved") return isFav(e) && !isDup(e);
     return e.k === cat && (!grp || (e.grp || []).indexOf(grp) >= 0);
   }
   function catName(k) { var c = CATS.filter(function (x) { return x[0] === k; })[0]; return c ? c[1] : ""; }
