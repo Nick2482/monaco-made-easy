@@ -6,7 +6,7 @@
 window.MME = {
   // Districts, with rough height above sea level in metres (approximate, for the height chart).
   places: {
-    station:   { name: "Monaco Monte-Carlo station", short: "Station", area: "Monaco", height: 35, x: 38, label: "r", lat: 43.7393, lng: 7.4199 },
+    station:   { name: "Monaco Monte-Carlo station", short: "Station", area: "Monaco", height: 35, x: 38, label: "r", lat: 43.73886, lng: 7.41956 },
     casino:    { name: "Casino Square", short: "Casino", area: "Monte-Carlo", height: 40, x: 66, label: "b", lat: 43.7397, lng: 7.4277 },
     port:      { name: "Port Hercule", short: "Port", area: "La Condamine", height: 2, x: 44, label: "b", lat: 43.7356, lng: 7.4212 },
     palace:    { name: "Prince's Palace", short: "Palace", area: "Monaco-Ville (the Rock)", height: 60, x: 21, label: "a", lat: 43.7313, lng: 7.4199 },

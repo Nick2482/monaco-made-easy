@@ -167,7 +167,7 @@
       (last ? '<p class="tr-last">' + tb("**Last train tonight:** {t} to {place}", { t: hhmm(last.at), place: TR.places[last.o[3]] }) + "</p>" : '<p class="tr-last">' + tb("**No more trains tonight.** The times above are tomorrow’s.") + "</p>");
   }
   // Best train for a journey along the coast: walk to one of our four stations, ride, walk on.
-  var TR_ST = { "Monaco-Monte-Carlo": [43.7393, 7.4199, "Monaco Monte-Carlo station"], "Cap-d'Ail": [43.7206, 7.39438, "Cap d’Ail station"], "Roquebrune-Cap-Martin": [43.76062, 7.45734, "Roquebrune-Cap-Martin station"], "Carnoles": [43.76204, 7.48143, "Carnolès station"], "Menton": [43.774703, 7.4931157, "Menton station"], "Menton Garavan": [43.7852801, 7.517236, "Menton-Garavan station"], "Èze": [43.7222004, 7.3568809, "Èze-sur-Mer station"] };
+  var TR_ST = { "Monaco-Monte-Carlo": [43.73886, 7.41956, "Monaco Monte-Carlo station"], "Cap-d'Ail": [43.7206, 7.39438, "Cap d’Ail station"], "Roquebrune-Cap-Martin": [43.76062, 7.45734, "Roquebrune-Cap-Martin station"], "Carnoles": [43.76204, 7.48143, "Carnolès station"], "Menton": [43.774703, 7.4931157, "Menton station"], "Menton Garavan": [43.7852801, 7.517236, "Menton-Garavan station"], "Èze": [43.7222004, 7.3568809, "Èze-sur-Mer station"] };
   function trainOption(from, to, now) {
     if (!TR || !TR.dep) return null;
     now = now || monacoNow();

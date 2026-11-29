@@ -407,7 +407,7 @@
   // station you're starting from count (Monaco's station is long and underground, so allow 700 m).
   function fromStation(to, opts, at) {
     var best = null;
-    at = at || { lat: 43.7393, lng: 7.4199 };   // Monaco Monte-Carlo station
+    at = at || { lat: 43.73886, lng: 7.41956 };   // Monaco Monte-Carlo station
     (G.station || []).forEach(function (x) {
       if (Math.abs(x.lat - at.lat) * 111000 > 700 || Math.abs(x.lng - at.lng) * 80500 > 700) return;
       var r = route({ lat: x.lat, lng: x.lng }, to, opts);
