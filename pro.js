@@ -137,7 +137,7 @@
   }
   function unlock(code, how) {
     set("mme-pro", code); set("mme-pro-test", null);
-    if (window.MMEStats) window.MMEStats.track("Pro unlocked", { how: how });
+    if (window.MMEStats) window.MMEStats.track("Pro unlocked", { how: how, ref: (function () { try { return localStorage.getItem("mme-ref") || "none"; } catch (e) { return "none"; } })() });
     window.dispatchEvent(new Event("mme-pro"));
   }
 
