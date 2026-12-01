@@ -111,7 +111,12 @@
     if (!inIosApp() || !iosPlugin()) return;
     ios.P.getProducts({ productIdentifiers: [CONFIG.iosSku] }).then(function (r) {
       var pr = r && r.products && r.products[0];
-      if (pr) { ios.price = pr.priceString; ios.ready = true; }
+      if (pr) {
+        // Format the store's price in the store's own currency (the plugin's priceString can come out in dollars).
+        try { ios.price = pr.currencyCode && pr.price != null ? new Intl.NumberFormat(document.documentElement.lang || "en-GB", { style: "currency", currency: pr.currencyCode }).format(+pr.price) : pr.priceString; }
+        catch (e) { ios.price = pr.priceString; }
+        ios.ready = true;
+      }
     }).catch(function () {}).then(function () { return iosCheckOwned("apple-restore"); })
       .then(function () { window.dispatchEvent(new Event("mme-pro")); });
   }
