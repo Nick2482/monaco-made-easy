@@ -1161,6 +1161,7 @@ html.cjk .xmas-card strong { font-family: "PingFang SC", "Hiragino Mincho ProN",
 #bk-near { margin-top: 8px; }
 .info-list .rank-go { margin-left: 6px; vertical-align: middle; }
 .way-photo.photo-full { aspect-ratio: 3 / 2; }
+.way-photo.photo-wide { aspect-ratio: auto; }
 .wk-photos img[src$="cathedral.jpg"] { object-position: center 70%; }
 /* Arrival choices: make the chosen one unmistakable in the champagne look. */
 :root:not([data-theme="dark"]) .ar-opt input:checked + span { background: #fdf0f1; border-color: var(--red); box-shadow: inset 5px 0 0 var(--red); }

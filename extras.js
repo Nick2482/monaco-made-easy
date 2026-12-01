@@ -591,7 +591,7 @@
   festiveApply();
   setInterval(festiveApply, 3600000);
   var XMAS = [
-    { name: "Christmas tree and Casino lights", where: "Place du Casino", ll: [43.7397, 7.4277], from: "2026-11-29", to: "2027-01-10", photo: "img/casino-christmas-2026.jpg", alt: "The Casino and its Christmas tree on the night the lights were switched on",
+    { name: "Christmas tree and Casino lights", where: "Place du Casino", ll: [43.7397, 7.4277], from: "2026-11-29", to: "2027-01-10", photo: "img/casino-christmas-2026.jpg?v=3", wide: true, alt: "The Christmas tree in Casino Square, seen from the top of the Casino steps",
       what: "The giant Christmas tree in front of the Casino is now lit: it was switched on on Sunday 29 November. Light shows play on the Casino front every 30 minutes from 18:00 to midnight on 4–6 and 11–13 December, then every evening from 18 December to 10 January. Christmas chalets line the Avenue de Monte-Carlo until 3 January.",
       tip: "From the Christmas village, the public lifts by the Auditorium take you straight up. No climb.", route: "port-casino" },
     { name: "Christmas Village", where: "Quai Albert 1er, Port Hercule", ll: PORT, from: "2026-12-04", to: "2027-01-03",
@@ -627,7 +627,7 @@
         "<h1>" + esc(t("Christmas in Monaco")) + '</h1><p class="lede-dark">' + esc(t("The Christmas village, the ice rink, the lights and New Year’s Eve, and the easy way between them.")) + "</p>" +
         (window.L && window.MMEMap ? '<div class="yt-map xm-map" id="xm-map" role="application" aria-label="' + esc(t("Map")) + '"></div>' : "") +
         '<ol class="wo-list xm-list">' + XMAS.map(function (x, i) {
-          return '<li class="wo-ev" data-xm="' + i + '">' + (x.photo ? '<img class="way-photo photo-full" src="' + x.photo + '" width="1200" height="800" loading="lazy" alt="' + esc(t(x.alt || "")) + '">' : "") + '<span class="ev-date">' + esc(x.from ? dateRange(x.from, x.to) : t(x.when)) + '</span><strong><span class="yt-num xm-num">' + (i + 1) + "</span>" + esc(t(x.name)) + "</strong>" +
+          return '<li class="wo-ev" data-xm="' + i + '">' + (x.photo ? '<img class="way-photo ' + (x.wide ? "photo-wide" : "photo-full") + '" src="' + x.photo + '" width="1200" height="' + (x.wide ? 558 : 800) + '" loading="lazy" alt="' + esc(t(x.alt || "")) + '">' : "") + '<span class="ev-date">' + esc(x.from ? dateRange(x.from, x.to) : t(x.when)) + '</span><strong><span class="yt-num xm-num">' + (i + 1) + "</span>" + esc(t(x.name)) + "</strong>" +
             '<span class="wo-where">' + esc(x.where) + "</span><p>" + esc(t(x.what)) + (x.tip ? " " + esc(t(x.tip)) : "") + "</p>" +
             '<div class="wo-acts">' + goBtn(t(x.name), x.ll) + (x.route ? '<a class="btn-small" href="#/go/' + x.route + '">' + esc(t("See the lift route")) + "</a>" : "") + "</div></li>";
         }).join("") + "</ol>" +
