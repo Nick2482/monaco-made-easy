@@ -112,6 +112,7 @@
     </div>
 
     <div data-os="android">
+      <p class="playstore-go" hidden><a class="go red" href="https://play.google.com/store/apps/details?id=com.monacomadeeasy.www.twa"><span data-l="en">Get it on Google Play</span><span data-l="fr">Disponible sur Google Play</span><span data-l="it">Disponibile su Google Play</span></a></p>
       <ol class="steps">
         <li>
           <strong><span data-l="en">Help us launch on Google Play</span><span data-l="fr">Aidez-nous à lancer l’appli sur Google Play</span><span data-l="it">Aiutaci a lanciare l’app su Google Play</span></strong>
@@ -135,7 +136,8 @@
   <p class="small"><a href="/"><span data-l="en">Open Monaco Made Easy</span><span data-l="fr">Ouvrir Monaco Made Easy</span><span data-l="it">Apri Monaco Made Easy</span></a> · <a href="https://www.instagram.com/monacomadeeasy/" target="_blank" rel="noopener">Instagram</a> · <a href="https://x.com/Monacomadeeasy" target="_blank" rel="noopener">X</a> · <a href="privacy.html">Privacy</a></p>
 </main>
 <script src="stores.js"></script>
-<script>if (window.MMEStores && window.MMEStores.appStore.live) document.querySelectorAll(".appstore-go").forEach(function (e) { e.hidden = false; e.parentNode.querySelectorAll("ol.steps").forEach(function (o) { o.hidden = true; }); });</script>
+<script>if (window.MMEStores && window.MMEStores.playStore && window.MMEStores.playStore.live) document.querySelectorAll(".playstore-go").forEach(function (e) { e.hidden = false; e.parentNode.querySelectorAll("ol.steps").forEach(function (o) { o.hidden = true; }); });
+if (window.MMEStores && window.MMEStores.appStore.live) document.querySelectorAll(".appstore-go").forEach(function (e) { e.hidden = false; e.parentNode.querySelectorAll("ol.steps").forEach(function (o) { o.hidden = true; }); });</script>
 <script>
 (function () {
   var html = document.documentElement, main = document.querySelector(".tp"), lang = "en";
