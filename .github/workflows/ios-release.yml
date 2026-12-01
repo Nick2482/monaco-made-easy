@@ -58,6 +58,9 @@ jobs:
           if [ -n "$X" ]; then sudo xcode-select -s "$X/Contents/Developer"; fi
           xcodebuild -version
           xcodebuild -version | head -1 | grep -qE "Xcode (2[6-9]|[3-9][0-9])" || { echo "No Xcode 26 on this Mac" | tee "$GITHUB_WORKSPACE/build.log"; exit 1; }
+      - name: Clear the Swift package cache
+        # A half-finished download left in this cache stops the build ("already exists in file system").
+        run: rm -rf ~/Library/Caches/org.swift.swiftpm ~/Library/org.swift.swiftpm ~/Library/Developer/Xcode/DerivedData/*/SourcePackages || true
       - name: Prepare the app
         working-directory: ios-app
         run: npm ci && npm run sync
