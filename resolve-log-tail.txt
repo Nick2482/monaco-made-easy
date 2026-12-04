@@ -1,0 +1,27 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild -resolvePackageDependencies -project App.xcodeproj -scheme App -clonedSourcePackagesDirPath /Users/runner/work/_temp/spm
+
+Resolve Package Graph
+
+Fetching from https://github.com/ionic-team/capacitor-swift-pm.git
+
+Fetching from https://github.com/ionic-team/ion-ios-geolocation.git
+
+Creating working copy of package ‘capacitor-swift-pm’
+
+Checking out 8.6.0 of package ‘capacitor-swift-pm’
+
+Creating working copy of package ‘ion-ios-geolocation’
+
+Checking out 3.0.0 of package ‘ion-ios-geolocation’
+
+
+Resolved source packages:
+  IONGeolocationLib: https://github.com/ionic-team/ion-ios-geolocation.git @ 3.0.0
+  CapgoNativePurchases: /Users/runner/work/monaco-made-easy/monaco-made-easy/ios-app/node_modules/@capgo/native-purchases @ local
+  CapacitorGeolocation: /Users/runner/work/monaco-made-easy/monaco-made-easy/ios-app/node_modules/@capacitor/geolocation @ local
+  capacitor-swift-pm: https://github.com/ionic-team/capacitor-swift-pm.git @ 8.6.0
+  CapApp-SPM: /Users/runner/work/monaco-made-easy/monaco-made-easy/ios-app/ios/App/CapApp-SPM @ local
+
+2026-12-04 20:18:59.320 xcodebuild[1317:6715] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+resolved source packages: IONGeolocationLib, CapgoNativePurchases, CapacitorGeolocation, capacitor-swift-pm, CapApp-SPM
