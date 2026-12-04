@@ -1,0 +1,13 @@
+2026-12-04 20:24:47.822 Df App[7156:6932] [com.apple.BoardServices:XPCErrors] [C:1] Alloc com.apple.frontboard.systemappservices
+2026-12-04 20:24:48.372 Df App[7156:68cb] [com.apple.BoardServices:XPCErrors] [C:2] Alloc com.apple.backboard.hid-services.xpc
+2026-12-04 20:24:48.745 E  App[7156:692f] [com.apple.extensionkit:default] Failed to resolve host network app id to config: bundleID: com.apple.WebKit.Networking instance ID: Optional([_EXExtensionInstanceIdentifier: F0D9BD5B-0938-45EF-8F65-5F8CFC18A425])
+2026-12-04 20:24:50.230 Df App[7156:68cb] [com.apple.BoardServices:XPCErrors] [C:3] Alloc com.apple.inputservice.input-ui-host
+2026-12-04 20:24:50.811 Df App[7156:692f] [com.apple.xpc:connection] [0x105206ff0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-04 20:24:51.581 E  App[7156:68cb] [com.apple.WebKit:ResourceLoadStatistics] Failed to request storage access quirks from WebPrivacy.
+2026-12-04 20:24:51.581 E  App[7156:68cb] [com.apple.WebKit:ResourceLoadStatistics] Failed to request known fingerprinting scripts from WebPrivacy: Error Domain=WebPrivacyErrorDomain Code=1001 "List data not found" UserInfo={NSLocalizedDescription=List data not found}
+2026-12-04 20:24:51.582 E  App[7156:68cb] [com.apple.WebKit:ResourceLoadStatistics] Failed to request storage access user agent string quirks from WebPrivacy.
+2026-12-04 20:24:51.676 E  App[7156:68cb] [com.apple.WebKit:ResourceLoadStatistics] Failed to request query parameters from WebPrivacy.
+2026-12-04 20:24:53.831 Df App[7156:693e] [com.apple.AppSSO:SOClient] configurationWithCompletion: success = YES, error = (null)
+2026-12-04 20:25:01.310 E  App[7156:68cb] [com.apple.WebKit:ResourceLoadStatistics] Failed to request allowed query parameters from WebPrivacy.
+2026-12-04 20:25:02.764 E  App[7156:69ce] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[7231] makeImagePlus:3798: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-04 20:25:08.882 E  App[7156:68cb] [com.apple.WebKit:ResourceLoadStatistics] Failed to request restricted opener domains from WebPrivacy

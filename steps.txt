@@ -1,0 +1,143 @@
+20:20:05 xcrun simctl boot 49F4FCA9-8C49-41B3-89C9-D566E0FAEB82
+  -> 0
+20:20:19 xcrun simctl bootstatus 49F4FCA9-8C49-41B3-89C9-D566E0FAEB82 -b
+Monitoring boot status for iPhone 16 (49F4FCA9-8C49-41B3-89C9-D566E0FAEB82).
+[2026-12-04 20:21:06 +0000] Status=2, isTerminal=NO, Elapsed=00:59.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:41 seconds
+
+[2026-12-04 20:21:07 +0000] Status=2, isTerminal=NO, Elapsed=01:00.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:42 seconds
+
+[2026-12-04 20:21:08 +0000] Status=2, isTerminal=NO, Elapsed=01:01.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:43 seconds
+
+[2026-12-04 20:21:09 +0000] Status=2, isTerminal=NO, Elapsed=01:02.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:44 seconds
+
+[2026-12-04 20:21:10 +0000] Status=2, isTerminal=NO, Elapsed=01:03.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:45 seconds
+
+[2026-12-04 20:21:11 +0000] Status=2, isTerminal=NO, Elapsed=01:04.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:46 seconds
+
+[2026-12-04 20:21:12 +0000] Status=2, isTerminal=NO, Elapsed=01:05.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:47 seconds
+
+[2026-12-04 20:21:13 +0000] Status=2, isTerminal=NO, Elapsed=01:06.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:48 seconds
+
+[2026-12-04 20:21:14 +0000] Status=2, isTerminal=NO, Elapsed=01:07.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:49 seconds
+
+[2026-12-04 20:21:18 +0000] Status=2, isTerminal=NO, Elapsed=01:10.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:50 seconds
+
+[2026-12-04 20:21:23 +0000] Status=2, isTerminal=NO, Elapsed=01:15.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.managedconfiguration.migrator (MCProfile.migrator, user-agnostic)
+		Migration Elapsed:00:52 seconds
+
+[2026-12-04 20:21:25 +0000] Status=2, isTerminal=NO, Elapsed=01:18.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.MobileSafari.migrator (MobileSafari.migrator)
+		Migration Elapsed:00:57 seconds
+
+[2026-12-04 20:21:30 +0000] Status=4, isTerminal=NO, Elapsed=01:22.
+	Waiting on System App
+
+[2026-12-04 20:21:31 +0000] Status=4, isTerminal=NO, Elapsed=01:24.
+	Waiting on System App
+
+[2026-12-04 20:21:32 +0000] Status=4, isTerminal=NO, Elapsed=01:25.
+	Waiting on System App
+
+[2026-12-04 20:21:33 +0000] Status=4, isTerminal=NO, Elapsed=01:26.
+	Waiting on System App
+
+[2026-12-04 20:21:35 +0000] Status=4, isTerminal=NO, Elapsed=01:28.
+	Waiting on System App
+
+[2026-12-04 20:21:36 +0000] Status=4, isTerminal=NO, Elapsed=01:29.
+	Waiting on System App
+
+[2026-12-04 20:21:37 +0000] Status=4, isTerminal=NO, Elapsed=01:30.
+	Waiting on System App
+
+[2026-12-04 20:21:37 +0000] Status=4, isTerminal=NO, Elapsed=01:30.
+	Waiting on System App
+
+[2026-12-04 20:21:38 +0000] Status=4, isTerminal=NO, Elapsed=01:31.
+	Waiting on System App
+
+[2026-12-04 20:21:40 +0000] Status=4, isTerminal=NO, Elapsed=01:32.
+	Waiting on System App
+
+[2026-12-04 20:21:46 +0000] Status=4294967295, isTerminal=YES, Elapsed=01:39.
+	Finished
+
+  -> 0
+20:21:48 xcrun simctl status_bar 49F4FCA9-8C49-41B3-89C9-D566E0FAEB82 override --time 9:41 --batteryState charged --batteryLevel 100 --cellularBars 4
+  -> 0
+20:24:05 xcrun simctl location 49F4FCA9-8C49-41B3-89C9-D566E0FAEB82 set 43.7393,7.4278
+  -> 0
+20:24:12 xcrun simctl install 49F4FCA9-8C49-41B3-89C9-D566E0FAEB82 ios-app/ios/App/build/Build/Products/Debug-iphonesimulator/App.app
+  -> 0
+20:24:38 xcrun simctl privacy 49F4FCA9-8C49-41B3-89C9-D566E0FAEB82 grant location com.monacomadeeasy.app
+  -> 0
+20:24:44 xcrun simctl launch --terminate-running-process 49F4FCA9-8C49-41B3-89C9-D566E0FAEB82 com.monacomadeeasy.app
+com.monacomadeeasy.app: 7156
+  -> 0
+20:24:53 xcrun simctl io 49F4FCA9-8C49-41B3-89C9-D566E0FAEB82 screenshot shots/0-after-launch.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/0-after-launch.png
+  -> 0
+7156	0	UIKitApplication:com.monacomadeeasy.app[ce3c][rb-legacy]
+20:25:49 xcrun simctl io 49F4FCA9-8C49-41B3-89C9-D566E0FAEB82 screenshot shots/1-home.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/1-home.png
+  -> 0
+20:26:02 xcrun simctl io 49F4FCA9-8C49-41B3-89C9-D566E0FAEB82 screenshot shots/2-map.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/2-map.png
+  -> 0
+20:26:16 xcrun simctl io 49F4FCA9-8C49-41B3-89C9-D566E0FAEB82 screenshot shots/3-transport.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/3-transport.png
+  -> 0
+20:26:19 xcrun simctl io 49F4FCA9-8C49-41B3-89C9-D566E0FAEB82 screenshot shots/4-guide-eat.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/4-guide-eat.png
+  -> 0
+20:26:24 xcrun simctl io 49F4FCA9-8C49-41B3-89C9-D566E0FAEB82 screenshot shots/5-villages.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/5-villages.png
+  -> 0
+20:26:27 xcrun simctl io 49F4FCA9-8C49-41B3-89C9-D566E0FAEB82 screenshot shots/6-info.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/6-info.png
+  -> 0
+20:26:30 xcrun simctl io 49F4FCA9-8C49-41B3-89C9-D566E0FAEB82 screenshot shots/7-pro.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/7-pro.png
+  -> 0
+Retired
