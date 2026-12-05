@@ -56,6 +56,17 @@
         "<p>" + esc(t("Monaco Made Easy is now on Google Play: free, with the same routes, map and guide.")) + "</p>" +
         '<a class="btn btn-navy ic-store" href="' + esc(window.MMEStores.playStore.url) + '" target="_blank" rel="noopener">' + esc(t("Open Google Play")) + "</a></div></aside>";
     }
+    // On a computer, once the apps are in the stores: both store buttons, to get it on the phone.
+    if (!isIOS() && !/android/i.test(navigator.userAgent || "") && (appStoreLive() || playLive())) {
+      return '<aside class="install-card" data-where="' + where + '">' +
+        (where === "home" ? '<button type="button" class="ic-x" aria-label="' + esc(t("Not now")) + '">×</button>' : "") +
+        '<span class="ic-ico">' + ICON + "</span><div><strong>" + esc(t("Get the app on your phone")) + "</strong>" +
+        "<p>" + esc(t("Free on iPhone and Android, with the same routes, map and guide.")) + "</p>" +
+        '<p class="ic-stores">' +
+        (appStoreLive() ? '<a class="btn btn-navy ic-store" data-store="App Store" href="' + esc(window.MMEStores.appStore.url) + '" target="_blank" rel="noopener">App Store</a>' : "") +
+        (playLive() ? '<a class="btn btn-navy ic-store" data-store="Google Play" href="' + esc(window.MMEStores.playStore.url) + '" target="_blank" rel="noopener">Google Play</a>' : "") +
+        "</p></div></aside>";
+    }
     var steps = isIOS() ? t("On iPhone: tap the Share button (the square with an arrow) at the bottom of Safari, then “Add to Home Screen”.")
       : t("Open your browser’s menu (⋮ or ⋯) and choose “Install app” or “Add to Home screen”.");
     return '<aside class="install-card" data-where="' + where + '">' +
@@ -69,8 +80,8 @@
     root.querySelectorAll(".install-card:not(.rate-card)").forEach(function (c) {
       var x = c.querySelector(".ic-x");
       if (x) x.addEventListener("click", function () { set("mme-install-x", "1"); c.remove(); });
-      var store = c.querySelector(".ic-store");
-      if (store) { store.addEventListener("click", function () { if (window.MMEStats) window.MMEStats.track("App Store opened", { where: c.dataset.where }); }); return; }
+      var stores = c.querySelectorAll(".ic-store");
+      if (stores.length) { stores.forEach(function (st) { st.addEventListener("click", function () { if (window.MMEStats) window.MMEStats.track("App Store opened", { where: c.dataset.where, store: st.dataset.store || "" }); }); }); return; }
       var go = c.querySelector(".ic-go");
       function refresh() {
         if (!document.body.contains(c)) { window.removeEventListener("mme-install", refresh); return; }

@@ -263,10 +263,10 @@
     return '<section class="page"><h1>' + esc(t("Good to know")) + "</h1>" + sos + (X ? X.knowCard() + X.offlineCard() : "") +
       '<a class="pro-link" href="#/pro">' + (window.MMEPro ? window.MMEPro.badge() : "") + "<span><strong>" + esc(t("Monaco Made Easy Pro")) + "</strong><small>" + esc(t("What’s included, and how to get it")) + "</small></span></a>" +
       (window.MMEInstall ? window.MMEInstall.card("info") + window.MMEInstall.shareCard() : "") +
-      '<p class="play-soon">' + esc(t("Coming soon to Google Play. You can already add this app to your home screen: in your browser’s menu, choose “Add to Home Screen”.")) + "</p>" + '<dl class="info">' + items.map(function (i) {
+      '<dl class="info">' + items.map(function (i) {
       return "<div><dt>" + esc(i[0]) + "</dt><dd>" + esc(i[1]) + "</dd></div>";
     }).join("") + "</dl>" + (X ? X.eventsInfo() : "") +
-      guidesBlock("") + '<p class="unchecked">' + esc(t("This is a preview. Details are gathered from published sources and are being checked on the ground before launch.")) + "</p>" +
+      guidesBlock("") +
       '<p class="legal-links"><a href="mailto:hello@monacomadeeasy.com?subject=' + encodeURIComponent("Monaco Made Easy feedback") + '">' + esc(t("Spotted something wrong? Tell us")) + '</a><a href="https://www.instagram.com/monacomadeeasy/" target="_blank" rel="noopener">Instagram</a><a href="https://x.com/Monacomadeeasy" target="_blank" rel="noopener">X</a><a href="privacy.html">' + esc(t("Privacy policy")) + '</a><a href="terms.html">' + esc(t("Terms of sale")) + "</a></p></section>";
   }
 
