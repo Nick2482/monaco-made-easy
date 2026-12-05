@@ -37,6 +37,7 @@
   // where: "home" (can be closed for good) or "info" (always shown until installed).
   function playLive() { return !!(window.MMEStores && window.MMEStores.playStore && window.MMEStores.playStore.live) && !(window.MMEPro && window.MMEPro.inPlayApp && window.MMEPro.inPlayApp()); }
   function appStoreLive() { return !!(window.MMEStores && window.MMEStores.appStore && window.MMEStores.appStore.live) && !window.MMENative; }
+  function badgeLang() { var l = window.MMEI18N && window.MMEI18N.lang ? window.MMEI18N.lang() : "en"; return /^(en|fr|it|de|es|zh|ja|ko|ru)$/.test(l) ? l : "en"; }
   function card(where) {
     if (installed()) return "";
     if (where === "home" && get("mme-install-x")) return "";
@@ -63,8 +64,8 @@
         '<span class="ic-ico">' + ICON + "</span><div><strong>" + esc(t("Get the app on your phone")) + "</strong>" +
         "<p>" + esc(t("Free on iPhone and Android, with the same routes, map and guide.")) + "</p>" +
         '<p class="ic-stores">' +
-        (appStoreLive() ? '<a class="btn btn-navy ic-store" data-store="App Store" href="' + esc(window.MMEStores.appStore.url) + '" target="_blank" rel="noopener">App Store</a>' : "") +
-        (playLive() ? '<a class="btn btn-navy ic-store" data-store="Google Play" href="' + esc(window.MMEStores.playStore.url) + '" target="_blank" rel="noopener">Google Play</a>' : "") +
+        (appStoreLive() ? '<a class="ic-store" data-store="App Store" href="' + esc(window.MMEStores.appStore.url) + '" target="_blank" rel="noopener"><img src="img/badges/appstore-' + badgeLang() + '.svg" alt="' + esc(t("Download on the App Store")) + '" height="48"></a>' : "") +
+        (playLive() ? '<a class="ic-store" data-store="Google Play" href="' + esc(window.MMEStores.playStore.url) + '" target="_blank" rel="noopener"><img src="img/badges/googleplay-' + badgeLang() + '.svg" alt="' + esc(t("Get it on Google Play")) + '" height="48"></a>' : "") +
         "</p></div></aside>";
     }
     var steps = isIOS() ? t("On iPhone: tap the Share button (the square with an arrow) at the bottom of Safari, then “Add to Home Screen”.")

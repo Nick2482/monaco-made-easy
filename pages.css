@@ -49,5 +49,5 @@ body { padding-bottom: 0; background: #fff; }
 .gp-fig.gp-fig-three figcaption { grid-column: 1 / -1; }
 
 .gp .gp-stores { display: flex; gap: 10px; flex-wrap: wrap; margin: 2px 0 0; }
-.gp .gp-stores .btn { flex: 1 1 140px; background: #fff; color: var(--navy); }
+.gp .gp-stores img { height: 48px; width: auto; display: block; }
 @media (display-mode: standalone) { .gp .gp-stores { display: none; } }
