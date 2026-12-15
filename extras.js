@@ -605,9 +605,9 @@
     { name: "New Year’s Eve", where: "Port Hercule", ll: [43.7343, 7.4214], when: "31 December",
       what: "Fireworks over the harbour at midnight, and the Christmas village stays open late with music.",
       tip: "The quays get very crowded. The Rock, above the harbour, has a good view of the fireworks." },
-    { name: "Christmas in Menton", where: "Mail du Bastion and Esplanade Francis-Palmero, Menton", ll: [43.77481, 7.50845], when: "Early December to early January", noMap: true,
-      what: "Usually around 35 chalets by the sea, with an ice rink and rides, open from 10:00. Menton announces this year’s programme in November.",
-      tip: "The train from Monaco takes about 10 minutes." }
+    { name: "Christmas in Menton", where: "Mail du Bastion and Esplanade Francis-Palmero, Menton", ll: [43.77481, 7.50845], from: "2026-12-05", to: "2027-01-03", noMap: true,
+      what: "The Christmas market is on the Mail du Bastion, by the sea: wooden chalets, festive food, rides, and an ice rink by the Cocteau museum. Open 10:00–19:00 Sunday to Thursday, and until 22:00 on Fridays and Saturdays. Free entry.",
+      tip: "Father Christmas is in the Biovès Gardens from 19 to 24 December. The train from Monaco takes about 10 minutes." }
   ];
   var XMAS_TIPS = [
     "On 25 December and 1 January most shops are closed and buses run a holiday timetable. Check the live times in the app.",
