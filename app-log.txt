@@ -1,0 +1,14 @@
+2026-12-15 09:19:13.273 Df App[6516:62ec] [com.apple.BoardServices:XPCErrors] [C:1] Alloc com.apple.frontboard.systemappservices
+2026-12-15 09:19:13.850 Df App[6516:62ec] [com.apple.BoardServices:XPCErrors] [C:2] Alloc com.apple.backboard.hid-services.xpc
+2026-12-15 09:19:14.198 E  App[6516:6302] [com.apple.extensionkit:default] Failed to resolve host network app id to config: bundleID: com.apple.WebKit.Networking instance ID: Optional([_EXExtensionInstanceIdentifier: 6F1C4A97-94D1-4654-83C7-631F302F69EE])
+2026-12-15 09:19:15.575 Df App[6516:62ec] [com.apple.BoardServices:XPCErrors] [C:3] Alloc com.apple.inputservice.input-ui-host
+2026-12-15 09:19:16.364 Df App[6516:6308] [com.apple.xpc:connection] [0x10160b840] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-15 09:19:18.244 Df App[6516:6308] [com.apple.AppSSO:SOClient] configurationWithCompletion: success = YES, error = (null)
+2026-12-15 09:19:19.275 E  App[6516:62ec] [com.apple.WebKit:ResourceLoadStatistics] Failed to request storage access quirks from WebPrivacy.
+2026-12-15 09:19:19.276 E  App[6516:62ec] [com.apple.WebKit:ResourceLoadStatistics] Failed to request query parameters from WebPrivacy.
+2026-12-15 09:19:19.280 E  App[6516:62ec] [com.apple.WebKit:ResourceLoadStatistics] Failed to request storage access user agent string quirks from WebPrivacy.
+2026-12-15 09:19:19.280 E  App[6516:62ec] [com.apple.WebKit:ResourceLoadStatistics] Failed to request known fingerprinting scripts from WebPrivacy: Error Domain=WebPrivacyErrorDomain Code=1001 "List data not found" UserInfo={NSLocalizedDescription=List data not found}
+2026-12-15 09:19:20.438 E  App[6516:6302] [com.apple.TextInputUI:CandidateGeneration] Attempted to update accumulator from source type: 0, after completion has already been called for token:[8A635566]. This is an error and will be ignored.
+2026-12-15 09:19:26.781 E  App[6516:62ec] [com.apple.WebKit:ResourceLoadStatistics] Failed to request allowed query parameters from WebPrivacy.
+2026-12-15 09:19:27.602 E  App[6516:634b] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[6527] makeImagePlus:3798: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-15 09:19:36.195 E  App[6516:62ec] [com.apple.WebKit:ResourceLoadStatistics] Failed to request restricted opener domains from WebPrivacy
